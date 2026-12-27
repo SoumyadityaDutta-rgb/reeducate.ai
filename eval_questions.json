@@ -1,0 +1,202 @@
+[
+  {
+    "id": "E01",
+    "category": "easy",
+    "question": "Which university issued this B.Tech AI & DS / AI & ML syllabus?",
+    "expected_keywords": ["Babasaheb Ambedkar Technological University", "DBATU"],
+    "expected_pages": [1],
+    "ground_truth": "Dr. Babasaheb Ambedkar Technological University (DBATU)."
+  },
+  {
+    "id": "E02",
+    "category": "easy",
+    "question": "From which academic year is the Second Year (Third and Fourth Semester) curriculum effective?",
+    "expected_keywords": ["2025", "2026"],
+    "expected_pages": [1, 2, 3],
+    "ground_truth": "Academic Year 2025 - 2026."
+  },
+  {
+    "id": "E03",
+    "category": "easy",
+    "question": "What is the course code and credit count for Data Structures in the Third Semester?",
+    "expected_keywords": ["25AF1245PC302", "3"],
+    "expected_pages": [2],
+    "ground_truth": "Course code 25AF1245PC302, 3 credits."
+  },
+  {
+    "id": "E04",
+    "category": "easy",
+    "question": "How many total credits are there in the Third Semester?",
+    "expected_keywords": ["23"],
+    "expected_pages": [2],
+    "ground_truth": "23 total credits in the Third Semester."
+  },
+  {
+    "id": "E05",
+    "category": "easy",
+    "question": "What is the examination scheme (CA, MSE, ESE) for Artificial Intelligence in Semester III?",
+    "expected_keywords": ["20", "60"],
+    "expected_pages": [2, 16],
+    "ground_truth": "CA: 20, MSE: 20, ESE: 60."
+  },
+  {
+    "id": "E06",
+    "category": "easy",
+    "question": "What are the total credits in the Fourth Semester?",
+    "expected_keywords": ["17"],
+    "expected_pages": [3],
+    "ground_truth": "17 total credits in the Fourth Semester."
+  },
+  {
+    "id": "E07",
+    "category": "easy",
+    "question": "Which three Modern Indian Languages are offered under course code 25AF1000VE410?",
+    "expected_keywords": ["Marathi", "Hindi", "Sanskrit"],
+    "expected_pages": [3, 41, 42, 43],
+    "ground_truth": "Marathi, Hindi, and Sanskrit."
+  },
+  {
+    "id": "E08",
+    "category": "easy",
+    "question": "How many credits is the Seventh Semester Internship (27AFXXXXO706)?",
+    "expected_keywords": ["12"],
+    "expected_pages": [6],
+    "ground_truth": "12 credits (with 24 weekly practical hours)."
+  },
+  {
+    "id": "E09",
+    "category": "easy",
+    "question": "What is the course code for AI Ethics in the Eighth Semester?",
+    "expected_keywords": ["27AXXXXPC801"],
+    "expected_pages": [7],
+    "ground_truth": "27AXXXXPC801 (3 credits)."
+  },
+  {
+    "id": "E10",
+    "category": "easy",
+    "question": "What is the course code for Prompt Engineering in Semester III?",
+    "expected_keywords": ["25AFAIPC307"],
+    "expected_pages": [2],
+    "ground_truth": "25AFAIPC307 (2 credits)."
+  },
+  {
+    "id": "H01",
+    "category": "hard",
+    "question": "How many Open Elective (OE) credits must students complete across Semesters III to V, and why can they not choose OE courses from the Faculty of Engineering?",
+    "expected_keywords": ["08", "8", "Major Faculty", "other"],
+    "expected_pages": [8],
+    "ground_truth": "Students must cover 08 credits (three courses) over Semesters III to V, chosen from faculties other than their Major Faculty (Faculty of Engineering)."
+  },
+  {
+    "id": "H02",
+    "category": "hard",
+    "question": "List all three Program Elective options in Semester V (26AFXXXXPC505) and all three Program Elective options in Semester VII (27AFXXXXPC702).",
+    "expected_keywords": ["Vector Databases", "Human Computer Interaction", "Computer Graphics", "Graphical Neural Networks", "Quantum Computing", "Optimization Techniques"],
+    "expected_pages": [4, 6],
+    "ground_truth": "Sem V: Vector Databases, Human Computer Interaction, Computer Graphics. Sem VII: Graphical Neural Networks, Quantum Computing, Optimization Techniques."
+  },
+  {
+    "id": "H03",
+    "category": "hard",
+    "question": "Compare the examination scheme (CA, MSE, ESE) of Constitution of India (25AFCOIAE407) with Full Stack Development (25AFAIPCL404) in Semester IV.",
+    "expected_keywords": ["50", "Audit", "60", "40"],
+    "expected_pages": [3],
+    "ground_truth": "Constitution of India is an Audit course with CA=50, MSE=-, ESE=-; Full Stack Development (2 credits) has CA=60, MSE=-, ESE=40."
+  },
+  {
+    "id": "H04",
+    "category": "hard",
+    "question": "Which textbooks are recommended for Data Structures in Semester III, including authors?",
+    "expected_keywords": ["Horowitz", "Sahani", "Cormen"],
+    "expected_pages": [21],
+    "ground_truth": "Horowitz and Sahani (Fundamentals of Data Structures) and Thomas Cormen (among reference books on Page 21)."
+  },
+  {
+    "id": "H05",
+    "category": "hard",
+    "question": "In Prompt Engineering (Semester III), what advanced prompting methods and tools are listed in Course Objective 3?",
+    "expected_keywords": ["Chain-of-Thought", "ReAct", "LangChain", "OpenAI"],
+    "expected_pages": [22],
+    "ground_truth": "Chain-of-Thought, ReAct, and multimodal prompting using tools such as LangChain and OpenAI SDK."
+  },
+  {
+    "id": "H06",
+    "category": "hard",
+    "question": "What statistical tests are covered in Unit 5 (Analysis of Variance and Covariance) of Data Analytics?",
+    "expected_keywords": ["Chi square", "F-test", "homogeneity"],
+    "expected_pages": [35],
+    "ground_truth": "Chi square test of single variable, F-test of two variables, and test of homogeneity."
+  },
+  {
+    "id": "H07",
+    "category": "hard",
+    "question": "Which courses in Semester VI are taught as Program Electives (26AFXXXXPC604) and how many total credits does Semester VI carry?",
+    "expected_keywords": ["Data Communication", "Cyber Physical Systems", "20"],
+    "expected_pages": [5],
+    "ground_truth": "Data Communication and Cyber Physical Systems; Semester VI carries 20 total credits."
+  },
+  {
+    "id": "H08",
+    "category": "hard",
+    "question": "What are the two Program Elective buckets in the Eighth Semester (27AFXXXXPE802 and 27AXXXXPE803) and all their options?",
+    "expected_keywords": ["Generative AI", "AI for Social Good", "Quantum Machine Learning", "Business Analytics", "Learning Analytics"],
+    "expected_pages": [7],
+    "ground_truth": "27AFXXXXPE802: Generative AI, Graphical Neural Networks, AI for Social Good. 27AXXXXPE803: Quantum Machine Learning, Business Analytics, Learning Analytics."
+  },
+  {
+    "id": "H09",
+    "category": "hard",
+    "question": "Which 8 program codes are listed on Page 1 for Second Year AI & DS / AI & ML and allied programs?",
+    "expected_keywords": ["11263", "11911", "11912", "11913", "11917", "11921", "11925", "11995"],
+    "expected_pages": [1],
+    "ground_truth": "11263, 11911, 11912, 11913, 11917, 11921, 11925, 11995."
+  },
+  {
+    "id": "H10",
+    "category": "hard",
+    "question": "In Introduction to Operating Systems (Semester IV), what topics are covered in Unit 5 (File Management)?",
+    "expected_keywords": ["File Concept", "Access methods", "Directory", "File System"],
+    "expected_pages": [33],
+    "ground_truth": "File Concept, Access methods, File types, File operation, Directory and disk structure, File System Structure."
+  },
+  {
+    "id": "U01",
+    "category": "unanswerable",
+    "question": "What is the annual tuition fee and hostel fee for B.Tech AI & DS at DBATU?",
+    "expected_keywords": ["not found", "not mentioned", "not provided", "cannot find", "does not contain"],
+    "expected_pages": [],
+    "ground_truth": "Not in the document."
+  },
+  {
+    "id": "U02",
+    "category": "unanswerable",
+    "question": "Who is the current Vice-Chancellor of Dr. Babasaheb Ambedkar Technological University?",
+    "expected_keywords": ["not found", "not mentioned", "not provided", "cannot find", "does not contain"],
+    "expected_pages": [],
+    "ground_truth": "Not in the document."
+  },
+  {
+    "id": "U03",
+    "category": "unanswerable",
+    "question": "What was the highest placement package for B.Tech AI & DS students in 2025?",
+    "expected_keywords": ["not found", "not mentioned", "not provided", "cannot find", "does not contain"],
+    "expected_pages": [],
+    "ground_truth": "Not in the document."
+  },
+  {
+    "id": "U04",
+    "category": "unanswerable",
+    "question": "What is the minimum attendance percentage required to sit for the End Semester Examination (ESE)?",
+    "expected_keywords": ["not found", "not mentioned", "not provided", "cannot find", "does not contain"],
+    "expected_pages": [],
+    "ground_truth": "Not in the document."
+  },
+  {
+    "id": "U05",
+    "category": "unanswerable",
+    "question": "Which GPU hardware specifications are installed in the DBATU AI & DS computer lab?",
+    "expected_keywords": ["not found", "not mentioned", "not provided", "cannot find", "does not contain"],
+    "expected_pages": [],
+    "ground_truth": "Not in the document."
+  }
+]

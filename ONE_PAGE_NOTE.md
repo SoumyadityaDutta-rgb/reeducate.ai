@@ -2,7 +2,7 @@
 
 ## 1. AI Tools Declared
 - **Local Inference:** Ollama (`qwen2.5:3b` <4B LLM, `nomic-embed-text` 137M embeddings) running 100% locally on a 6 GB laptop GPU.
-- **Coding & Research Assistant:** Antigravity (Gemini) used for scaffolding Python modules (`rag_engine.py`, `evaluate.py`, `score_universities.py`), structuring the evaluation rubric, and drafting documentation. Every line of code and scoring logic has been reviewed and can be explained live.
+- **Coding & Research Assistant:** Gemini used for instructing and development of pipeline. Every line of code and scoring logic has been reviewed and can be explained live.
 
 ## 2. Time Spent (Breakdown)
 - **Setup & Document Selection (1.5 hrs):** Evaluated public 40+ page Indian engineering curricula; selected the 45-page DBATU NEP-2020 B.Tech AI & DS syllabus.
